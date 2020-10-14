@@ -1,4 +1,4 @@
-##If you directly want the finished database script :
+If you directly want the finished database script :
 ```SQL
 USE [master]
 GO
